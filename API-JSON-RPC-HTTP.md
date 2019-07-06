@@ -630,6 +630,7 @@ Creates new message call transaction
   - `password`: `STRING` - The password address from.
   - `amount`: `INTEGER` - Integer of the value sent with this transaction
   - `fee`: `STRING` - Fee of transaction - Accepted values `high` `medium` `low`
+  - `data`: `STRING` - Custom data to store with transaction
 
 ```js
 params: [{
@@ -637,7 +638,8 @@ params: [{
   "to": "VTx31b9ad4ac95a8f4d4ba7f4c5bb908e20",
   "password": "PASSWORD_WALLET_FROM",
   "amount": "1",
-  "fee": "high"
+  "fee": "high",
+  "data": "happy birthday"
 }]
 ```
 
