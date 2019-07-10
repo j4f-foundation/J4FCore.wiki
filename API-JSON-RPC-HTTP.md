@@ -47,7 +47,7 @@ Default JSON-RPC endpoints:
 You can start use the HTTP JSON-RPC visit url ex.
 ```js
 http://NODE_IP:NODE_PORT/api/?method=net_version
-http://NODE_IP:NODE_PORT/api/?method=getBalance&wallet=VTx00000000000000000000000000000000
+http://NODE_IP:NODE_PORT/api/?method=getBalance&wallet=J4F00000000000000000000000000000000000000000000000000000000
 ```
 
 ## url Info
@@ -326,7 +326,7 @@ http://NODE_IP:NODE_PORT/api/?id=8&method=mxc_coinbase
 {
   "id":8,
   "jsonrpc": "2.0",
-  "result": "VTx00000000000000000000000000000000"
+  "result": "J4F00000000000000000000000000000000000000000000000000000000"
 }
 ```
 
@@ -355,7 +355,7 @@ http://NODE_IP:NODE_PORT/api/?id=9&method=mxc_accounts
 {
   "id":9,
   "jsonrpc": "2.0",
-  "result": ["VTx00000000000000000000000000000000"]
+  "result": ["J4F00000000000000000000000000000000000000000000000000000000"]
 }
 ```
 
@@ -394,7 +394,7 @@ http://NODE_IP:NODE_PORT/api/?id=10&method=mxc_addAccount&password=example_passw
   "id":10,
   "jsonrpc": "2.0",
   "result": {
-      "wallet":VTx00000000000000000000000000000000",
+      "wallet":J4F00000000000000000000000000000000000000000000000000000000",
       "public":"PUBLIC KEY....",
       "private":"PRIVATE KEY...."
   }
@@ -442,7 +442,7 @@ Returns the balance of the account of given address.
 
 ```js
 params: [
-   "wallet":"VTx00000000000000000000000000000000"
+   "wallet":"J4F00000000000000000000000000000000000000000000000000000000"
 ]
 ```
 
@@ -454,10 +454,10 @@ params: [
 ##### Example
 ```js
 // JSON-RPC Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getBalance","params":["wallet":"VTx00000000000000000000000000000000"],"id":12}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getBalance","params":["wallet":"J4F00000000000000000000000000000000000000000000000000000000"],"id":12}'
 
 //HTTP Request
-http://NODE_IP:NODE_PORT/api/?id=12&method=mxc_getBalance&wallet=VTx00000000000000000000000000000000
+http://NODE_IP:NODE_PORT/api/?id=12&method=mxc_getBalance&wallet=J4F00000000000000000000000000000000000000000000000000000000
 
 // Result
 {
@@ -479,7 +479,7 @@ Returns the pending balance of the account of given address.
 
 ```js
 params: [
-   "wallet":"VTx00000000000000000000000000000000"
+   "wallet":"J4F00000000000000000000000000000000000000000000000000000000"
 ]
 ```
 
@@ -491,10 +491,10 @@ params: [
 ##### Example
 ```js
 // JSON-RPC Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getPendingBalance","params":["wallet":"VTx00000000000000000000000000000000"],"id":13}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getPendingBalance","params":["wallet":"J4F00000000000000000000000000000000000000000000000000000000"],"id":13}'
 
 //HTTP Request
-http://NODE_IP:NODE_PORT/api/?id=13&method=mxc_getPendingBalance&wallet=VTx00000000000000000000000000000000
+http://NODE_IP:NODE_PORT/api/?id=13&method=mxc_getPendingBalance&wallet=J4F00000000000000000000000000000000000000000000000000000000
 
 // Result
 {
@@ -516,7 +516,7 @@ Returns the number of transactions *sent* from an address.
 
 ```js
 params: [
-   "wallet":"VTx00000000000000000000000000000000"
+   "wallet":"J4F00000000000000000000000000000000000000000000000000000000"
 ]
 ```
 
@@ -529,10 +529,10 @@ params: [
 ##### Example
 ```js
 // JSON-RPC Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getTransactionCount","params":["wallet":"VTx00000000000000000000000000000000"],"id":14}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getTransactionCount","params":["wallet":"J4F00000000000000000000000000000000000000000000000000000000"],"id":14}'
 
 //HTTP Request
-http://NODE_IP:NODE_PORT/api/?id=14&method=mxc_getTransactionCount&wallet=VTx00000000000000000000000000000000
+http://NODE_IP:NODE_PORT/api/?id=14&method=mxc_getTransactionCount&wallet=J4F00000000000000000000000000000000000000000000000000000000
 
 // Result
 {
@@ -566,10 +566,10 @@ params: [
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getBlockTransactionCountByHash","params":["hash":"00005cd741f6691aaece42e0ede9ec66bd68098a47d7d1f72f4f953e3fe02773"],"id":15}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getBlockTransactionCountByHash","params":["hash":"00006b5fd55b164ab4421c8c47913653c761fb3305767cb41009798474bcfdc9864b6a454f64feeb79b2b05576c3b73242c4ff41836d535f4d7728e1a291c853"],"id":15}'
 
 //HTTP Request
-http://NODE_IP:NODE_PORT/api/?id=15&method=mxc_getBlockTransactionCountByHash&hash=00005cd741f6691aaece42e0ede9ec66bd68098a47d7d1f72f4f953e3fe02773
+http://NODE_IP:NODE_PORT/api/?id=15&method=mxc_getBlockTransactionCountByHash&hash=00006b5fd55b164ab4421c8c47913653c761fb3305767cb41009798474bcfdc9864b6a454f64feeb79b2b05576c3b73242c4ff41836d535f4d7728e1a291c853
 
 // Result
 {
@@ -634,8 +634,8 @@ Creates new message call transaction
 
 ```js
 params: [{
-  "from": "VTxed481ddab0bc5acefbaa67a2f35f8839",
-  "to": "VTx31b9ad4ac95a8f4d4ba7f4c5bb908e20",
+  "from": "J4F00000000000000000000000000000000000000000000000000000000",
+  "to": "J4F00000000000000000000000000000000000000000000000000000000",
   "password": "PASSWORD_WALLET_FROM",
   "amount": "1",
   "fee": "high",
@@ -659,7 +659,7 @@ http://NODE_IP:NODE_PORT/api/?id=17&method=mxc_sendTransaction&params...[{see ab
 {
   "id":17,
   "jsonrpc": "2.0",
-  "result": "f2f54a0e6beac9d117c9c1d3287512947c2c17329ae4dd8b5bb89900fc70e499"
+  "result": "26b87dd081c462cfe771771ba8f656cc220733789a5b613beaa63beae09e3e3343525eaa9ec41fe147f71525a41aa26978db13d609e9b2502d244d4968b4f74a"
 }
 ```
 
@@ -676,7 +676,7 @@ Returns information about a block by hash.
 
 ```js
 params: [
-   "hash":"0000cdd334c36ebc602462664b52c3d5df61f5e12b761695b164267bc789e0c5",
+   "hash":"00006b5fd55b164ab4421c8c47913653c761fb3305767cb41009798474bcfdc9864b6e454f64feeb79b2b05576c3b73242c4ff41836d535f4d7728e1a291c853",
    "transactions":false
 ]
 ```
@@ -700,10 +700,10 @@ params: [
 ##### Example
 ```js
 // JSON-RPC Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getBlockByHash","params":["0000cdd334c36ebc602462664b52c3d5df61f5e12b761695b164267bc789e0c5", "transactions":false],"id":18}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getBlockByHash","params":["00006b5fd55b164ab4421c8c47913653c761fb3305767cb41009798474bcfdc9864b6e454f64feeb79b2b05576c3b73242c4ff41836d535f4d7728e1a291c853", "transactions":false],"id":18}'
 
 //HTTP Request
-http://NODE_IP:NODE_PORT/api/?id=18&method=mxc_getBlockByHash&hash=0000cdd334c36ebc602462664b52c3d5df61f5e12b761695b164267bc789e0c5&transactions=0
+http://NODE_IP:NODE_PORT/api/?id=18&method=mxc_getBlockByHash&hash=00006b5fd55b164ab4421c8c47913653c761fb3305767cb41009798474bcfdc9864b6e454f64feeb79b2b05576c3b73242c4ff41836d535f4d7728e1a291c853&transactions=0
 
 // Result
 {
@@ -711,11 +711,11 @@ http://NODE_IP:NODE_PORT/api/?id=18&method=mxc_getBlockByHash&hash=0000cdd334c36
 "jsonrpc":"2.0",
 "result": {
     "height": "100",
-    "hash": "0000cdd334c36ebc602462664b52c3d5df61f5e12b761695b164267bc789e0c5",
+    "hash": "00006b5fd55b164ab4421c8c47913653c761fb3305767cb41009798474bcfdc9864b6e454f64feeb79b2b05576c3b73242c4ff41836d535f4d7728e1a291c853",
     "parentHash": "null",
     "nonce": "13785",
     "transactionsRoot": "210059b75e34048962171df100572d45a912d27a7c3c44e5708d9a0fe1fac38b",
-    "miner": "VTx31b9ad4ac95a8f4d4ba7f4c5bb908e20",
+    "miner": "J4Fcaab3a3087a4c5b3c32dba34adf1726b86c7ba24c96c4b859f6f8a26",
     "difficulty": "1420552106474293933196125558253485924058694448219036746811467852730196165",
     "totalDifficulty":  "1766847064778384329583297500742918515827483896875618958121606201292619775",
     "timestamp": "1545881112",
@@ -770,7 +770,7 @@ Returns the information about a transaction requested by transaction hash.
 
 ```js
 params: [
-   "hash":"7378fe81f12248f7759a0535601ef2b5c9398a9956f9b254b06d3810e456687f"
+   "hash":"26b87dd086c462cfe771771ba8f656cc220733789a5b613beaa63beae09e3e3343525eaa9ec41fe147f71525a41aa26978db13d609e9b2502d244d4968b4f74a"
 ]
 ```
 
@@ -790,21 +790,21 @@ params: [
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getTransactionByHash","params":["hash":"7378fe81f12248f7759a0535601ef2b5c9398a9956f9b254b06d3810e456687f"],"id":20}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_getTransactionByHash","params":["hash":"26b87dd086c462cfe771771ba8f656cc220733789a5b613beaa63beae09e3e3343525eaa9ec41fe147f71525a41aa26978db13d609e9b2502d244d4968b4f74a"],"id":20}'
 
 //HTTP Request
-http://NODE_IP:NODE_PORT/api/?id=20&method=mxc_getTransactionByHash&hash=7378fe81f12248f7759a0535601ef2b5c9398a9956f9b254b06d3810e456687f
+http://NODE_IP:NODE_PORT/api/?id=20&method=mxc_getTransactionByHash&hash=26b87dd086c462cfe771771ba8f656cc220733789a5b613beaa63beae09e3e3343525eaa9ec41fe147f71525a41aa26978db13d609e9b2502d244d4968b4f74a
 
 // Result
 {
   "jsonrpc":"2.0",
   "id":20,
   "result":{
-    "blockHash":"0000cdd334c36ebc602462664b52c3d5df61f5e12b761695b164267bc789e0c5",
+    "blockHash":"00006b5fd55b164ab4421c8c47913653c761fb3305767cb41009798474bcfdc9864b6a454f64feeb79b2b05576c3b73242c4ff41836d535f4d7728e1a291c853",
     "blockHeight":"1000",
-    "hash":"7378fe81f12248f7759a0535601ef2b5c9398a9956f9b254b06d3810e456687f",
-    "from":"VTx00000000000000000000000000000000",
-    "to":"VTx00000000000000000000000000000000",
+    "hash":"26b87dd086c462cfe771771ba8f656cc220733789a5b613beaa63beae09e3e3343525eaa9ec41fe147f71525a41aa26978db13d609e9b2502d244d4968b4f74a",
+    "from":"J4F00000000000000000000000000000000000000000000000000000000",
+    "to":"J4F00000000000000000000000000000000000000000000000000000000",
     "fee":"0.00000900",
     "amount":"429",
     "signature":"ILPjd7CjCJj36NfoCg2ojY8gZyXSUKYCy3iiKn1H52WT+TZyMmgIwrVZ+BKNv+qQ1Qo+dmA46wi5X72L9jthKFnhbfRs/7xpQP8W9sglbrIRBhTZ0HqB70R6yg5flHgTAIPKKuO7QKW+5PYiQKaSsSztMaeryMe619BRyMeQI7/qRScc/AZUzshQdDqedjkb+2eiVNdQzvNn0oKQ5A0kt7Txd117vRXYxkkdcHl7WMTnBiwlyM0luTBSe6hGZRXD5MqOSj8p5zGKveIPzyxdbwX77e8KB/bLNuw8rGaZwdg2jYj9VjK1ILaiRsyhWi6HWvjLCpECY0QNlynbO4MDBw=="
@@ -824,7 +824,7 @@ Check if cant sign this wallet with this password
 
 ```js
 params: [
-   "wallet":"VTx00000000000000000000000000000000",
+   "wallet":"J4F00000000000000000000000000000000000000000000000000000000",
    "password":"EXAMPLE_PASSWORD"
 ]
 ```
@@ -836,10 +836,10 @@ params: [
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_sign","params":["wallet":"VTx00000000000000000000000000000000","password":"EXAMPLE_PASSWORD"],"id":20}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"mxc_sign","params":["wallet":"J4F00000000000000000000000000000000000000000000000000000000","password":"EXAMPLE_PASSWORD"],"id":20}'
 
 //HTTP Request
-http://NODE_IP:NODE_PORT/api/?id=20&method=mxc_sign&wallet=VTx00000000000000000000000000000000&password=EXAMPLE_PASSWORD
+http://NODE_IP:NODE_PORT/api/?id=20&method=mxc_sign&wallet=J4F00000000000000000000000000000000000000000000000000000000&password=EXAMPLE_PASSWORD
 
 // Result
 {
